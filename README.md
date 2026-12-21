@@ -56,6 +56,8 @@ A written English paragraph.
 ### Output
 An audio file in WAV format.
 
+![TEXT 2 SPEECH](screenshots/02-text-to-speech-gitbash-output.png)
+
 ### Source Code
 Refer to `text-to-speech/text_to_speech.sh`.
 
@@ -82,6 +84,8 @@ An audio file in FLAC format.
 
 ### Output
 Recognized text returned in JSON format.
+
+![SPEECH 2 TEXT](screenshots/04-recognized-text.png)
 
 ### Source Code
 Refer to `speech-to-text/speech_to_text.sh`.
