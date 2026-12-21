@@ -149,9 +149,15 @@ In this practical, a database and documents were created using the IBM Cloudant 
 
 Successfully created a database and documents and retrieved the stored documents using IBM Cloudant REST APIs through Postman.
 
+1. Database Created in IBM Cloudant
+
 ![Cloudant Database](cloudant/cloudant_database/database.png)
 
+2. IAM Access Token Generation Using Postman (POST Request)
+
 ![POST method](cloudant/postman_POST_method/post_method_output.png)
+
+3. Retrieving Cloudant Documents Using Postman (GET Request)
 
 ![GET method](cloudant/postman_GET_method/output_complete_data.png)
 
