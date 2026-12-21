@@ -110,3 +110,47 @@ API keys and private service credentials are not included in this repository. Us
 - IBM Text-to-Speech Documentation: https://cloud.ibm.com/docs/text-to-speech
 - IBM Speech-to-Text Documentation: https://cloud.ibm.com/docs/speech-to-text
 - GitHub: https://github.com/
+
+
+
+---
+
+# Practical 3: IBM Cloudant – Database Management Using Postman
+
+## Aim
+
+To create a database and documents using IBM Cloudant and retrieve stored documents using Postman.
+
+## Description
+
+In this practical, a database and documents were created using the IBM Cloudant dashboard. Postman was used to generate an IAM access token through a POST request and retrieve the stored documents through a GET request using Bearer Token authentication.
+
+## Tools Used
+
+- IBM Cloud
+- IBM Cloudant
+- IBM Cloud IAM
+- Postman
+- REST API
+
+## Procedure
+
+1. Created a database using the IBM Cloudant dashboard.
+2. Added documents to the database.
+3. Generated an IAM access token using a POST request in Postman.
+4. Used the IBM Cloud API key and required form parameters.
+5. Copied the generated access token.
+6. Created a GET request using the Cloudant database URL.
+7. Selected Bearer Token authentication.
+8. Pasted the generated access token.
+9. Retrieved the database documents using `_all_docs?include_docs=true`.
+
+## Result
+
+Successfully created a database and documents and retrieved the stored documents using IBM Cloudant REST APIs through Postman.
+
+## Conclusion
+
+Learned cloud database management, IAM authentication, REST API requests, and document retrieval using IBM Cloudant and Postman.
+
+**Detailed documentation:** See `cloudant/README.md`.
