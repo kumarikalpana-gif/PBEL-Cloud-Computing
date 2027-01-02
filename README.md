@@ -1,175 +1,294 @@
-# IBM Cloud Speech Services – Text-to-Speech and Speech-to-Text
+# Cloud Computing – IBM Sponsored PBL Internship
 
 ## Project Overview
 
-This project was developed as part of the Project-Based Learning (PBL) course on Cloud Computing.
+This repository contains the practical work completed as part of the **Project-Based Learning (PBL) course on Cloud Computing**, sponsored by IBM in association with NASSCOM.
 
-The practical work demonstrates two AI-powered speech services provided by IBM Cloud:
+The course provided hands-on exposure to cloud computing concepts, IBM Cloud services, AI-powered applications, containerization, cloud databases, and conversational AI.
 
-1. **Text-to-Speech (TTS):** Converts written text into spoken audio.
-2. **Speech-to-Text (STT):** Converts spoken audio into written text.
+Through these practicals, we explored different IBM Cloud services and tools, performed API-based operations, managed Docker images, and created a conversational chatbot using IBM watsonx Orchestrate.
 
-The services were accessed using IBM Cloud API credentials and REST API requests through the Git Bash terminal using cURL commands.
+The repository documents the practical exercises, commands, configurations, screenshots, and outputs obtained during the learning process.
 
-No Python programming was used in these practicals.
+## Learning Objectives
 
-## Objectives
+- To understand cloud computing and its practical applications.
+- To explore IBM Cloud services and cloud-based AI tools.
+- To understand REST APIs, authentication, and cloud service integration.
+- To work with IBM Watson Text-to-Speech and Speech-to-Text services.
+- To create and manage databases using IBM Cloudant.
+- To understand Docker image creation, container management, and Docker Hub.
+- To explore IBM Cloud CLI and IBM Cloud Container Registry.
+- To create a conversational chatbot using IBM watsonx Orchestrate.
+- To gain practical experience with cloud platforms and their tools.
 
-- To understand the use of cloud-based AI services.
-- To explore IBM Watson Text-to-Speech.
-- To explore IBM Watson Speech-to-Text.
-- To understand API keys, service URLs, and REST API requests.
-- To convert text into audio using a cloud service.
-- To convert audio into text using a cloud service.
-- To execute cloud service requests through Git Bash.
-
-## Technologies Used
+## Technologies and Tools Used
 
 - IBM Cloud
 - IBM Watson Text-to-Speech
 - IBM Watson Speech-to-Text
-- REST APIs
-- cURL
+- IBM Cloudant
+- IBM Cloud IAM
+- IBM watsonx Orchestrate
+- IBM Cloud CLI
+- IBM Code Engine plugin
+- IBM Cloud Container Registry
+- Docker and Docker Hub
+- Node.js and Express.js
+- Postman
+- REST APIs and cURL
 - Git Bash
-- GitHub
+- PowerShell
+- Git and GitHub
 
-## Practical 1: Text-to-Speech
+## Practical Work
 
-### Aim
-To convert written text into an audio file using IBM Cloud Text-to-Speech.
+The following practicals were completed during the course.
 
-### Description
-The IBM Cloud Text-to-Speech service was used to convert a written English paragraph into spoken audio.
+### Practical 1: IBM Watson Text-to-Speech
 
-### Procedure
-1. Logged in to the IBM Cloud platform.
-2. Opened the Text-to-Speech service.
-3. Retrieved the service API credentials and endpoint URL.
-4. Prepared a cURL POST request.
-5. Specified the input text in JSON format.
-6. Executed the request using Git Bash.
-7. Received the generated audio and saved it as a WAV file.
+**Aim:** To convert written text into spoken audio using IBM Cloud Text-to-Speech.
 
-### Input
-A written English paragraph.
+**Work Performed:**
+- Explored the IBM Watson Text-to-Speech service.
+- Retrieved the service API credentials and endpoint URL.
+- Prepared and executed a cURL POST request using Git Bash.
+- Converted written English text into a WAV audio file.
 
-### Output
-An audio file in WAV format.
+**Output:** Generated audio file (`text2speech.wav`).
 
-![TEXT 2 SPEECH](screenshots/02-text-to-speech-gitbash-output.png)
+**Screenshots:**
 
-### Source Code
-Refer to `text-to-speech/text_to_speech.sh`.
+![IBM Text-to-Speech service](screenshots/01-ibm-text-to-speech-service.png)
 
-## Practical 2: Speech-to-Text
+![Text-to-Speech output using Git Bash](screenshots/02-text-to-speech-gitbash-output.png)
 
-### Aim
-To convert an audio file into written text using IBM Cloud Speech-to-Text.
-
-### Description
-The IBM Cloud Speech-to-Text service was used to recognize spoken words from an audio file and return the recognized text in JSON format.
-
-### Procedure
-1. Logged in to the IBM Cloud platform.
-2. Opened the Speech-to-Text service.
-3. Retrieved the service API credentials and endpoint URL.
-4. Selected an audio file in FLAC format.
-5. Prepared a cURL POST request.
-6. Specified the audio file as binary input.
-7. Executed the request using Git Bash.
-8. Received the recognized speech as text in JSON format.
-
-### Input
-An audio file in FLAC format.
-
-### Output
-Recognized text returned in JSON format.
-
-![SPEECH 2 TEXT](screenshots/04-recognized-text.png)
-
-### Source Code
-Refer to `speech-to-text/speech_to_text.sh`.
-
-## Results
-
-**Practical 1:** Successfully demonstrated the conversion of written text into spoken audio using IBM Cloud Text-to-Speech.
-
-**Practical 2:** Successfully demonstrated the conversion of spoken audio into written text using IBM Cloud Speech-to-Text.
-
-## Conclusion
-
-Through these practicals, we learned how cloud computing provides access to AI-powered services through APIs.
-
-IBM Cloud Text-to-Speech demonstrated speech synthesis, while IBM Cloud Speech-to-Text demonstrated speech recognition.
-
-We also gained practical experience with API authentication, service endpoints, cURL commands, Git Bash, and cloud-based service integration.
-
-## Security Note
-
-API keys and private service credentials are not included in this repository. Users must configure their own IBM Cloud service credentials locally before executing the scripts.
-
-## References
-
-- IBM Cloud: https://www.ibm.com/cloud
-- IBM Text-to-Speech Documentation: https://cloud.ibm.com/docs/text-to-speech
-- IBM Speech-to-Text Documentation: https://cloud.ibm.com/docs/speech-to-text
-- GitHub: https://github.com/
-
-
+**Source Files:** `text-to-speech/`
 
 ---
 
-# Practical 3: IBM Cloudant – Database Management Using Postman
+### Practical 2: IBM Watson Speech-to-Text
 
-## Aim
+**Aim:** To convert spoken audio into written text using IBM Cloud Speech-to-Text.
 
-To create a database and documents using IBM Cloudant and retrieve stored documents using Postman.
+**Work Performed:**
+- Explored the IBM Watson Speech-to-Text service.
+- Retrieved the service API credentials and endpoint URL.
+- Selected an audio file in FLAC format.
+- Executed a cURL POST request using Git Bash.
+- Retrieved the recognized speech in JSON format.
 
-## Description
+**Output:** Recognized text returned by the Speech-to-Text service.
 
-In this practical, a database and documents were created using the IBM Cloudant dashboard. Postman was used to generate an IAM access token through a POST request and retrieve the stored documents through a GET request using Bearer Token authentication.
+**Screenshots:**
 
-## Tools Used
+![IBM Speech-to-Text service](screenshots/03-ibm-speech-to-text-service.png)
 
-- IBM Cloud
-- IBM Cloudant
-- IBM Cloud IAM
-- Postman
-- REST API
+![Recognized speech output](screenshots/04-recognized-text.png)
 
-## Procedure
+**Source Files:** `speech-to-text/`
 
-1. Created a database using the IBM Cloudant dashboard.
-2. Added documents to the database.
-3. Generated an IAM access token using a POST request in Postman.
-4. Used the IBM Cloud API key and required form parameters.
-5. Copied the generated access token.
-6. Created a GET request using the Cloudant database URL.
-7. Selected Bearer Token authentication.
-8. Pasted the generated access token.
-9. Retrieved the database documents using `_all_docs?include_docs=true`.
+---
 
-## Result
+### Practical 3: IBM Cloudant – Database Management Using Postman
 
-Successfully created a database and documents and retrieved the stored documents using IBM Cloudant REST APIs through Postman.
+**Aim:** To create a database and documents in IBM Cloudant and retrieve stored documents using Postman.
 
-1. Database Created in IBM Cloudant
+**Work Performed:**
+- Created a database and documents using the IBM Cloudant dashboard.
+- Generated an IAM access token using a POST request in Postman.
+- Configured authentication using the generated Bearer Token.
+- Executed a GET request to retrieve database documents.
+- Retrieved document information in JSON format.
 
-![Cloudant Database](cloudant/cloudant_database/database.png)
+**Output:** Successfully created a Cloudant database and retrieved its stored documents through REST API requests.
 
-2. IAM Access Token Generation Using Postman (POST Request)
+**Important Screenshots:**
 
-![POST method](cloudant/postman_POST_method/post_method_output.png)
+![IBM Cloudant database](cloudant/cloudant_database/database.png)
 
-3. Retrieving Cloudant Documents Using Postman (GET Request)
+![IAM token generation using Postman](cloudant/postman_POST_method/post_method_output.png)
 
-![GET method](cloudant/postman_GET_method/output_complete_data.png)
+![Cloudant GET request complete response](cloudant/postman_GET_method/output_complete_data.png)
 
-![GET method](cloudant/postman_GET_method/output_brief_data.png)
+**Detailed Documentation:** [Practical 3 – IBM Cloudant](cloudant/README.md)
 
+---
+
+### Practical 4: Docker – Containerization of a Node.js Application
+
+**Aim:** To containerize a Node.js application using Docker and explore Docker image and container management.
+
+**Work Performed:**
+- Created a Node.js application using Express.js.
+- Prepared a Dockerfile to define the application environment.
+- Built a Docker image locally.
+- Created and managed Docker containers.
+- Explored Docker image and container management commands.
+- Created a Docker Hub repository.
+- Tagged, pushed, and pulled Docker images.
+- Explored Minikube installation and status and checked the kubectl client version.
+
+**Output:** Successfully built and managed a Docker image, ran a container, and pushed and pulled the image through Docker Hub.
+
+**Important Screenshots:**
+
+![Docker image build](docker/screenshots/02-docker-image-build.png)
+
+![Docker container running](docker/screenshots/03-docker-container-running.png)
+
+![Docker Hub image push](docker/screenshots/07-docker-hub-push.png)
+
+![Minikube status](docker/screenshots/10-minikube-status.png)
+
+**Detailed Documentation:** [Practical 4 – Docker](docker/README.md)
+
+---
+
+### Practical 5: IBM Cloud CLI – Building and Pushing Docker Images to IBM Cloud Container Registry
+
+**Aim:** To use IBM Cloud CLI and its plugins to build a Docker image and push it to IBM Cloud Container Registry.
+
+**Work Performed:**
+- Downloaded and installed IBM Cloud CLI on Windows.
+- Logged in to the IBM Cloud account.
+- Installed and checked the Code Engine plugin.
+- Installed the Container Registry plugin.
+- Authenticated Docker with IBM Cloud Container Registry.
+- Built a Docker image locally.
+- Created and verified a Container Registry namespace.
+- Tagged and pushed the Docker image to IBM Cloud Container Registry.
+- Verified the uploaded repository and image through the IBM Cloud dashboard.
+
+**Output:** Successfully built and pushed a Docker image to IBM Cloud Container Registry.
+
+**Important Screenshots:**
+
+![IBM Cloud CLI login](ibm-cloud-cli/screenshots/01-ibmcloud-login.png)
+
+![Container Registry namespace](ibm-cloud-cli/screenshots/05-container-registry-namespace-dashboard.png)
+
+![Docker image push to IBM Cloud Container Registry](ibm-cloud-cli/screenshots/04-docker-image-push.png)
+
+![Container Registry images dashboard](ibm-cloud-cli/screenshots/07-container-registry-images-dashboard.png)
+
+**Detailed Documentation:** [Practical 5 – IBM Cloud CLI](ibm-cloud-cli/README.md)
+
+---
+
+### Practical 6: IBM watsonx Orchestrate – Creating a Conversational Chatbot
+
+**Aim:** To create and configure a conversational chatbot using IBM watsonx Orchestrate Assistant Builder.
+
+**Work Performed:**
+- Accessed IBM watsonx Orchestrate through its dashboard.
+- Created a conversational assistant named `saathi`.
+- Configured welcome messages and customer questions.
+- Added predefined response options for product categories.
+- Configured conditions based on customer selections.
+- Created category-based conversation steps.
+- Previewed and tested the chatbot in a webpage.
+
+**Output:** Successfully created and tested a conversational chatbot for an online shopping scenario using predefined responses and conditional conversation steps.
+
+**Important Screenshots:**
+
+![Chatbot preview](watsonx-orchestrate/screenshots/01-chatbot-preview.png)
+
+![Chatbot running in webpage](watsonx-orchestrate/screenshots/02-chatbot-in-webpage.png)
+
+![Conditional conversation steps](watsonx-orchestrate/screenshots/03-conditional-steps.png)
+
+**Detailed Documentation:** [Practical 6 – IBM watsonx Orchestrate](watsonx-orchestrate/README.md)
+
+---
+
+## Overall Learning Outcomes
+
+Through these practical exercises, we gained hands-on experience in:
+
+- Using cloud-based AI services for speech synthesis and speech recognition.
+- Understanding API authentication, REST API requests, and service endpoints.
+- Managing cloud databases and retrieving documents using IBM Cloudant.
+- Creating Docker images and managing containers.
+- Publishing and retrieving container images using Docker Hub.
+- Working with IBM Cloud CLI and Container Registry.
+- Understanding the use of cloud-based development and deployment tools.
+- Designing conversational assistants using IBM watsonx Orchestrate.
+- Implementing predefined responses and conditional conversation flows.
+
+## Repository Structure
+
+```text
+Cloud Computing Practicals/
+│
+├── cloudant/
+│   ├── cloudant_database/
+│   ├── postman_POST_method/
+│   ├── postman_GET_method/
+│   └── README.md
+│
+├── docker/
+│   ├── screenshots/
+│   ├── app.js
+│   ├── dockerfile
+│   ├── package.json
+│   ├── package-lock.json
+│   └── README.md
+│
+├── ibm-cloud-cli/
+│   ├── screenshots/
+│   └── README.md
+│
+├── screenshots/
+│   ├── 01-ibm-text-to-speech-service.png
+│   ├── 02-text-to-speech-gitbash-output.png
+│   ├── 03-ibm-speech-to-text-service.png
+│   └── 04-recognized-text.png
+│
+├── speech-to-text/
+│   ├── input/
+│   ├── recognized-text.txt
+│   └── speech-to_text.sh
+│
+├── text-to-speech/
+│   ├── text_to_speech.sh
+│   └── text2speech.wav
+│
+├── watsonx-orchestrate/
+│   ├── screenshots/
+│   └── README.md
+│
+├── .env.example
+├── .gitignore
+└── README.md
+```
 
 ## Conclusion
 
-Learned cloud database management, IAM authentication, REST API requests, and document retrieval using IBM Cloudant and Postman.
+This PBL course provided practical exposure to different areas of cloud computing through IBM Cloud services and related technologies.
 
-**Detailed documentation:** See `cloudant/README.md`.
+Starting with AI-powered speech services, the practical work progressed to cloud database management, Docker containerization, IBM Cloud CLI, container registry operations, and conversational chatbot development.
+
+These exercises helped develop an understanding of how cloud platforms, APIs, containers, databases, and AI services can be used to build and manage cloud-based applications.
+
+The repository serves as a record of the practical work, implementation steps, screenshots, and learning outcomes achieved during the course.
+
+## Security Note
+
+- API keys, IAM access tokens, passwords, and private credentials are not included in this repository.
+- Users must configure their own IBM Cloud credentials before executing the relevant scripts or API requests.
+- Screenshots and configuration files should be checked to ensure that sensitive information is not exposed.
+
+## References
+
+- [IBM Cloud](https://www.ibm.com/cloud)
+- [IBM Watson Text-to-Speech](https://cloud.ibm.com/docs/text-to-speech)
+- [IBM Watson Speech-to-Text](https://cloud.ibm.com/docs/speech-to-text)
+- [IBM Cloudant](https://cloud.ibm.com/docs/Cloudant)
+- [IBM Cloud CLI](https://cloud.ibm.com/docs/cli)
+- [IBM Cloud Container Registry](https://cloud.ibm.com/docs/Registry)
+- [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate)
+- [Docker Documentation](https://docs.docker.com/)
+- [Postman Documentation](https://learning.postman.com/)
+- [GitHub](https://github.com/)
